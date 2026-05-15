@@ -1,0 +1,179 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+
+body {
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background:
+        linear-gradient(135deg,
+            #020617,
+            #07122b,
+            #0b1736);
+
+    font-family: "Segoe UI", sans-serif;
+
+    color: white;
+}
+
+/* ===== CONTAINER ===== */
+
+.container {
+    width: 420px;
+
+    padding: 45px 40px;
+
+    background: rgba(15, 23, 42, 0.95);
+
+    border-radius: 24px;
+
+    border: 1px solid rgba(255, 255, 255, 0.06);
+
+    box-shadow:
+        0 0 25px rgba(0, 0, 0, 0.45),
+        0 0 45px rgba(59, 130, 246, 0.08);
+
+    backdrop-filter: blur(10px);
+}
+
+/* ===== TITLE ===== */
+
+h1 {
+    text-align: center;
+
+    font-size: 42px;
+    font-weight: 700;
+
+    margin-bottom: 10px;
+}
+
+/* ===== SUBTITLE ===== */
+
+.subtitle {
+    text-align: center;
+
+    color: #94a3b8;
+
+    font-size: 14px;
+
+    margin-bottom: 35px;
+}
+
+/* ===== INPUTS ===== */
+
+input {
+    width: 100%;
+
+    padding: 16px 18px;
+
+    margin-bottom: 18px;
+
+    border-radius: 14px;
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+    background: rgba(2, 6, 23, 0.8);
+
+    color: white;
+
+    font-size: 16px;
+
+    transition: 0.3s ease;
+}
+
+input::placeholder {
+    color: #94a3b8;
+}
+
+input:focus {
+    outline: none;
+
+    border-color: #3b82f6;
+
+    box-shadow:
+        0 0 0 4px rgba(59, 130, 246, 0.12);
+}
+
+/* ===== BUTTON ===== */
+
+button {
+    width: 100%;
+
+    padding: 15px;
+
+    margin-top: 10px;
+
+    border: none;
+    border-radius: 14px;
+
+    background:
+        linear-gradient(135deg,
+            #2563eb,
+            #3b82f6);
+
+    color: white;
+
+    font-size: 18px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 10px 20px rgba(59, 130, 246, 0.3);
+}
+
+/* ===== MESSAGE ===== */
+
+.message {
+    margin-top: 22px;
+
+    padding: 14px;
+
+    border-radius: 12px;
+
+    text-align: center;
+
+    font-weight: 600;
+}
+
+.success {
+    background: rgba(34, 197, 94, 0.12);
+
+    border: 1px solid rgba(34, 197, 94, 0.2);
+
+    color: #4ade80;
+}
+
+.error {
+    background: rgba(239, 68, 68, 0.12);
+
+    border: 1px solid rgba(239, 68, 68, 0.2);
+
+    color: #f87171;
+}
+
+/* ===== WARNING ===== */
+
+.warning {
+    margin-top: 22px;
+
+    text-align: center;
+
+    color: #fbbf24;
+
+    font-size: 13px;
+}
